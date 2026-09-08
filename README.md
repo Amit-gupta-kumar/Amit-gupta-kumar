@@ -1,166 +1,392 @@
-<div align="center">
+# 👋 Hi, I'm Amit Kumar Gupta
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Amit+Kumar+Gupta;SQL+%26+Data+Enthusiast;Java+Developer+%7C+Educator;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+### .NET Developer | ASP.NET Core | C# | SQL Server | Backend Development
 
-<br/>
-
-<img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/54b6c068097599.5b50bca476b9b.gif" width="680" alt="coding gif"/>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-gupta-3123aa172)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amitkrgupta1812@gmail.com)
-[![Location](https://img.shields.io/badge/Kathmandu%2C_Nepal-FF5733?style=for-the-badge&logo=google-maps&logoColor=white)](#)
-
-</div>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F80ED&center=false&vCenter=true&width=700&lines=.NET+Developer;ASP.NET+Core+%7C+C%23+%7C+SQL+Server;RESTful+API+Development;EF+Core+%7C+Dapper+%7C+Stored+Procedures;Building+Scalable+Backend+Solutions" alt="Typing SVG" />
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-```sql
-SELECT * FROM developer WHERE name = 'Amit Kumar Gupta';
+I'm a **Computer Science Engineering graduate** and a **.NET Developer** focused on building reliable web applications, RESTful APIs, and database-driven solutions.
+
+I currently work as a **.NET Developer at Code Infinity Nepal**, where I work with **C#, ASP.NET Core, SQL Server, Entity Framework Core, Dapper, Stored Procedures, REST APIs, and layered application architecture**.
+
+I enjoy understanding how systems work internally — from an HTTP request entering a controller to business logic, data access, SQL execution, and the final response returned to the client.
+
+```csharp
+public class Amit
+{
+    public string Role => ".NET Developer";
+
+    public string Backend =>
+        "C# | ASP.NET Core | Web API | MVC";
+
+    public string Database =>
+        "SQL Server | SQL | Stored Procedures";
+
+    public string DataAccess =>
+        "Entity Framework Core | Dapper";
+
+    public string API =>
+        "RESTful APIs | Swagger/OpenAPI | Postman";
+
+    public string Frontend =>
+        "Razor | JavaScript | jQuery | AJAX | Bootstrap";
+
+    public string Approach =>
+        "Clean Code | Problem Solving | Continuous Improvement";
+}
 ```
 
-> 🎓 **CS Engineering Graduate** | 📍 Bangalore, India
->
-> A motivated technologist with hands-on experience in **SQL, Java, technical support**, and **education**.
-> I approach problems analytically — check the data, identify the root cause, deploy the fix.
-> Currently targeting **entry-level SQL / Data roles**.
-
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Technical Skills
 
-<img align="left" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9ffe72f5-f52b-45e4-b6a4-10d10a0f61cd/dbqhrey-670bf4fb-2f02-4688-bff3-094714b20d63.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi85ZmZlNzJmNS1mNTJiLTQ1ZTQtYjZhNC0xMGQxMGEwZjYxY2QvZGJxaHJleS02NzBiZjRmYi0yZjAyLTQ2ODgtYmZmMy0wOTQ3MTRiMjBkNjMuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.2G-arG8XZGXPGK8sqVD1XOtR5lzvRayyWzPLYsFHJZE" width="176"/>
+### 💻 .NET & Backend
 
-<div align="left">
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=c-sharp\&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
 
-### 💾 Database & Backend
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+* C#
+* .NET
+* ASP.NET Core MVC
+* ASP.NET Core Web API
+* RESTful API Development
+* CRUD Operations
+* DTOs
+* Dependency Injection
+* Model Binding & Validation
+* Exception Handling
+* Layered Architecture
+* Repository Pattern
+* Business Logic Implementation
+
+### 🗄️ Database & Data Access
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+
+* SQL Server
+* SQL
+* Stored Procedures
+* Entity Framework Core
+* Dapper
+* Database CRUD Operations
+* Query Optimization & Debugging
+* Database-Driven Application Development
 
 ### 🌐 Frontend & Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge\&logo=jquery\&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
 
-### 🔧 Other
-![Embedded C++](https://img.shields.io/badge/Embedded_C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-6DB33F?style=for-the-badge&logo=java&logoColor=white)
-![Testing](https://img.shields.io/badge/Software_Testing-FF6B6B?style=for-the-badge&logo=testinglibrary&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA-8E44AD?style=for-the-badge&logo=leetcode&logoColor=white)
+* Razor / `.cshtml`
+* HTML5
+* CSS3
+* JavaScript
+* jQuery
+* AJAX
+* FormData
+* Bootstrap
+* Toastr
+* Dynamic DOM Manipulation
 
-</div>
+### 🔌 API Testing & Development Tools
 
----
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge\&logo=swagger\&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
-## 💼 Work Experience
+* Swagger / OpenAPI
+* Postman
+* API Endpoint Testing
+* Request & Response Validation
+* HTTP Status Code Testing
+* JSON Request / Response Testing
+* Visual Studio 2022
+* Git & GitHub
 
-<img align="right" src="https://assets-v2.lottiefiles.com/a/5242aa62-b53a-11ef-b0b6-ebcc9a499711/Yad6B1BO7R.gif" width="320"/>
+### 📚 Previous Technologies
 
-### 🏫 Instructor — Sapthagiri College of Engineering
-`Jan 2025 – Mar 2026`
-- Collaborated with faculty to integrate industry-relevant tech into coursework
-- Guided students through modern programming and CS concepts
-
-### 🖥️ L1 Tech Support Analyst — Startek
-`Aug 2024 – Jan 2025`
-- Provided technical support to global clients with efficient resolutions
-- Analyzed root causes within systems and deployed targeted fixes
-
-### ☕ Java Trainer — WAN Education Foundation Pvt. Ltd.
-`Aug 2023 – Feb 2024`
-- Delivered comprehensive training in Java & SQL
-- Designed curriculum, assignments, and practical projects
-
-### ⚙️ Technology Trainee — Palle Technologies
-`6 Months`
-- Trained in Java, OOP, SQL, and Web Technologies
-- Solved complex problems hands-on during intensive training
-
-### 🌐 Web Developer Intern — The Webtrix Solutions Pvt. Ltd.
-`3 Months`
-- Developed and maintained frontend applications
-- Improved website usability through design-functionality integration
-
-### 🧪 Testing Trainee — Blue Square IT Services
-`1 Month`
-- Debugged and improved web applications by identifying software issues
+* Java
+* C
+* Flutter
+* Dart
+* Firebase
+* Embedded C++
+* Object-Oriented Programming
+* Data Structures & Algorithms
+* Software Testing
 
 ---
 
-## 🚀 Projects
+# 💼 Professional Experience
 
-<div align="center">
-<img src="https://themuseknoxville.org/wp-content/uploads/2025/07/July-2025-2.gif" width="200"/>
-</div>
+### .NET Developer — Code Infinity Nepal
 
-### 🤖 Self-Balancing Robot
-> A two-wheeled robot controlled via mobile phone, programmed in **Embedded C++** for Arduino Nano Every.
+**Jun 2026 – Present | Nepal**
 
+Working on web applications and backend services using the Microsoft .NET ecosystem.
 
-### 💬 Online Chat Application
-> A web-based chat platform using **HTML, CSS & JavaScript** with both group and private messaging features.
+**Key responsibilities and technologies:**
 
-### 🕒 World Clock System
-> Multi-timezone world clock web app.
+* Developing applications using **C# and ASP.NET Core**
+* Building and maintaining **RESTful Web APIs**
+* Developing **ASP.NET Core MVC applications**
+* Working with **SQL Server and Stored Procedures**
+* Implementing database operations using **Entity Framework Core and Dapper**
+* Developing **CRUD functionality** for business applications
+* Implementing **DTO-based request and response models**
+* Working with **Dependency Injection**
+* Following **layered application architecture**
+* Working with the flow:
 
----
+```text
+Controller
+    ↓
+DTO
+    ↓
+Service
+    ↓
+Repository
+    ↓
+Dapper / EF Core
+    ↓
+Stored Procedure / SQL
+    ↓
+SQL Server
+```
 
-## 🎓 Education
-
-| Degree | Institution | Year | Score |
-|--------|------------|------|-------|
-| 🎓 B.E in CS Engineering | Sapthagiri College of Engineering, Bengaluru | 2019–2022 | CGPA: 7.18 |
-| 📘 Diploma in CS Engineering | Acharya Polytechnic, Bengaluru | 2016–2019 | 71.65% |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Amit-gupta-kumar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Amit-gupta-kumar&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amit-gupta-kumar&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-
-</div>
-
----
-
-## 🌟 Strengths
-
-<div align="center">
-
-| 🤝 Teamwork | 🔍 Attention to Detail | ⚡ Fast Learner |
-|:-----------:|:---------------------:|:--------------:|
-| Collaborative and team-oriented | Sharp eye for data & bugs | Quick to adapt to new tech |
-
-| 🏭 Production-Ready | ⌨️ Typing Speed | ⏰ Punctual |
-|:-------------------:|:--------------:|:----------:|
-| Comfortable in live environments | Fast & accurate | Always on time |
-
-</div>
+* Testing and validating APIs using **Swagger / OpenAPI**
+* Testing API requests and responses using **Postman**
+* Working with HTTP methods, status codes, JSON payloads, and API responses
+* Developing frontend functionality using **Razor, JavaScript, jQuery and AJAX**
+* Implementing asynchronous operations using AJAX
+* Working with **FormData and file uploads**
+* Implementing server-side and client-side validation
+* Debugging application and database-related issues
+* Using **Git and GitHub** for source control
+* Working with **Visual Studio 2022**
 
 ---
 
-<div align="center">
+### Instructor — Sapthagiri College of Engineering
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"/>
+**Jan 2025 – Mar 2026 | Bengaluru, India**
 
-**I love connecting with people! If you want to say hi or collaborate, feel free to reach out.** 😊
+* Taught programming and computer science concepts.
+* Guided students through programming fundamentals and practical development.
+* Worked with programming, databases, and software development concepts.
+* Assisted students with debugging and problem solving.
 
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME)
+---
 
-</div>
+### L1 Technical Support Analyst — Startek
+
+**Aug 2024 – Jan 2025**
+
+* Provided technical support and troubleshooting.
+* Diagnosed application and system-related issues.
+* Assisted users with technical problems and issue resolution.
+
+---
+
+### Java Trainer — WAN Education Foundation Pvt. Ltd.
+
+**Aug 2023 – Feb 2024**
+
+* Conducted Java programming training.
+* Explained programming fundamentals and object-oriented concepts.
+* Guided learners through practical coding exercises.
+
+---
+
+### Technology Trainee — Palle Technologies
+
+**6 Months**
+
+* Worked with programming and software development concepts.
+* Gained practical exposure to development and technical problem solving.
+
+---
+
+### Web Developer Intern — The Webtrix Solutions Pvt. Ltd.
+
+**3 Months**
+
+* Worked on web development tasks.
+* Gained practical experience with frontend and web technologies.
+
+---
+
+### Testing Trainee — Blue Square IT Services
+
+**1 Month**
+
+* Gained exposure to software testing concepts.
+* Worked with basic testing and debugging practices.
+
+---
+
+# 📌 Featured Projects
+
+## 🎓 Student Management System
+
+A database-driven student management application built using the .NET ecosystem.
+
+**Technologies:**
+
+`C#` `ASP.NET Core MVC` `SQL Server` `Entity Framework Core` `JavaScript` `jQuery` `AJAX` `Bootstrap`
+
+**Features:**
+
+* Student CRUD operations
+* Create, read, update and delete functionality
+* SQL Server database integration
+* Entity Framework Core
+* AJAX-based operations
+* Dynamic student table
+* Image upload functionality
+* Form validation
+* Edit and delete functionality
+* JSON-based communication between frontend and backend
+
+---
+
+## 🤖 Self-Balancing Robot
+
+A hardware/software project involving sensor-based control and embedded programming.
+
+**Technologies:**
+
+`Embedded C++` `Sensors` `Microcontroller` `Control Logic`
+
+---
+
+## 💬 Online Chat Application
+
+A real-time communication application developed as an academic/project implementation.
+
+**Technologies:**
+
+`Java` `Firebase`
+
+---
+
+## 🌍 World Clock Application
+
+An application displaying time information for different locations around the world.
+
+**Technologies:**
+
+`Flutter` `Dart`
+
+---
+
+# 🎓 Education
+
+| Degree                                        | Institution                                  | Year        |
+| --------------------------------------------- | -------------------------------------------- | ----------- |
+| **B.E. Computer Science & Engineering**       | Sapthagiri College of Engineering, Bengaluru | 2019 – 2022 |
+| **Diploma in Computer Science & Engineering** | Acharya Polytechnic, Bengaluru               | 2016 – 2019 |
+
+**B.E. CGPA:** 7.18
+**Diploma:** 71.65%
+
+---
+
+# 🏗️ Development Architecture
+
+One of the architectures I work with in .NET applications:
+
+```text
+                    Client
+                      │
+                      ▼
+              Controller / API
+                      │
+                      ▼
+                     DTO
+                      │
+                      ▼
+                   Service
+                      │
+                      ▼
+                 Repository
+                      │
+              ┌───────┴───────┐
+              ▼               ▼
+           Dapper          EF Core
+              │               │
+              └───────┬───────┘
+                      ▼
+              Stored Procedure
+                 / SQL Query
+                      │
+                      ▼
+                  SQL Server
+```
+
+This architecture helps separate responsibilities and keeps the application easier to maintain, test, and extend.
+
+---
+
+# 🔧 What I Bring
+
+* Strong foundation in **C# and .NET development**
+* Practical experience with **ASP.NET Core MVC and Web API**
+* Hands-on experience with **SQL Server**
+* Experience with **Entity Framework Core and Dapper**
+* Understanding of **Stored Procedures and database operations**
+* Experience building and testing **RESTful APIs**
+* Hands-on API testing using **Swagger/OpenAPI and Postman**
+* Understanding of **layered architecture and repository-based data access**
+* Frontend integration using **JavaScript, jQuery and AJAX**
+* Strong debugging and problem-solving mindset
+* Experience explaining technical concepts clearly through my teaching background
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Amit-gupta-kumar&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amit-gupta-kumar&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amit-gupta-kumar&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 🤝 Let's Connect
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/amit-gupta-3123aa172">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:amitkrgupta1812@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### 💻 Building with .NET | 🗄️ Working with Data | 🚀 Solving Problems
+
+**Thanks for visiting my profile!**
+
+</p>
